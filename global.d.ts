@@ -10,6 +10,7 @@ declare module '*.css' {
   const content: unknown;
   export default content;
 }
+<<<<<<< HEAD
 declare module '*.scss' {
   const content: unknown;
   export default content;
@@ -18,6 +19,8 @@ declare module '*.sass' {
   const content: unknown;
   export default content;
 }
+=======
+>>>>>>> dad016e2cc207bf2c1b828b30b83f1a7d13469fb
 declare module '*.html' {
   const content: string;
   export default content;
@@ -50,5 +53,8 @@ declare module 'https://testingcf.jsdelivr.net/gh/StageDog/tavern_resource/dist/
     schema: z.ZodType<Record<string, any>> | (() => z.ZodType<Record<string, any>>),
   ): void;
 }
+<<<<<<< HEAD
 
 declare module 'https://testingcf.jsdelivr.net/gh/MagicalAstrogy/MagVarUpdate/artifact/bundle.js' {}
+=======
+>>>>>>> dad016e2cc207bf2c1b828b30b83f1a7d13469fb
