@@ -36,7 +36,10 @@
     "noImplicitReturns": true,
     "noFallthroughCasesInSwitch": true,
     "esModuleInterop": true,
+<<<<<<< HEAD
     "skipLibCheck": true,
+=======
+>>>>>>> 1fc398d400a93cfc86730cdf39734003d3570947
     "forceConsistentCasingInFileNames": true
   },
   "include": [
